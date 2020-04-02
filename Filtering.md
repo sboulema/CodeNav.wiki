@@ -1,5 +1,7 @@
 You can customize which code items show up or are hidden in CodeNav, by using the filter options.
 
+![Filtering](https://i.imgur.com/4hihno2.png)
+
 ![Filtering](https://i.imgur.com/MVI8ddx.png)
 
 **Kind**
